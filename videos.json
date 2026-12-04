@@ -1,6 +1,12 @@
 {
-  "updated": "2026-11-29T11:10:06.396555+00:00",
+  "updated": "2026-12-04T11:10:05.695142+00:00",
   "videos": [
+    {
+      "videoId": "5pGJk0Mk2Sk",
+      "title": "【楽譜あり！初級ピアノソロ】あわてんぼうのサンタクロース/クリスマスソング/piano｜心があたたまるクリスマス童謡",
+      "link": "https://www.youtube.com/watch?v=5pGJk0Mk2Sk",
+      "date": "2026年12月4日"
+    },
     {
       "videoId": "0j_AuElEwDA",
       "title": "【楽譜あり！中級ピアノソロ】雪の華/中島美嘉/piano｜冬に沁みる切ないバラード",
@@ -12,12 +18,6 @@
       "title": "【楽譜あり！中級ピアノソロ】メリクリ/BoA/piano｜冬に聴きたい切ないラブソング",
       "link": "https://www.youtube.com/watch?v=jY0GSLiI6OA",
       "date": "2026年11月6日"
-    },
-    {
-      "videoId": "HfhPGQwvFLY",
-      "title": "【楽譜あり！中級ピアノソロ】約束/渡辺徹/piano｜心に沁みる昭和の名バラード",
-      "link": "https://www.youtube.com/watch?v=HfhPGQwvFLY",
-      "date": "2026年10月23日"
     }
   ]
 }
